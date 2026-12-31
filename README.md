@@ -15,7 +15,7 @@ Cisco Packet Tracer enterprise topology simulating HQ (`R1-HQ`) and Branch (`R2-
 - **Security & Management:** SSHv2 hardening, local authentication, and `enable secret`
 
 ### Files in This Repository
-- `Enterprise_Network_VLSM_SSHv2.pkt` — Saved Packet Tracer lab file
+- `project1-enterprise-network-vlsm-sshv2.pkt` — Saved Packet Tracer lab file
 - `project1-screenshots/` — Verification screenshots (topology, VLANs/trunks, routing tables, DHCP/DNS, SSHv2, and connectivity tests)
 
 ### Verification Screenshots
